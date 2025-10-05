@@ -1,0 +1,14 @@
+/Users/chwayita/RiderProjects/WorkingWithStrings/bin/Debug/net8.0/WorkingWithStrings
+/Users/chwayita/RiderProjects/WorkingWithStrings/bin/Debug/net8.0/WorkingWithStrings.deps.json
+/Users/chwayita/RiderProjects/WorkingWithStrings/bin/Debug/net8.0/WorkingWithStrings.runtimeconfig.json
+/Users/chwayita/RiderProjects/WorkingWithStrings/bin/Debug/net8.0/WorkingWithStrings.dll
+/Users/chwayita/RiderProjects/WorkingWithStrings/bin/Debug/net8.0/WorkingWithStrings.pdb
+/Users/chwayita/RiderProjects/WorkingWithStrings/obj/Debug/net8.0/WorkingWithStrings.GeneratedMSBuildEditorConfig.editorconfig
+/Users/chwayita/RiderProjects/WorkingWithStrings/obj/Debug/net8.0/WorkingWithStrings.AssemblyInfoInputs.cache
+/Users/chwayita/RiderProjects/WorkingWithStrings/obj/Debug/net8.0/WorkingWithStrings.AssemblyInfo.cs
+/Users/chwayita/RiderProjects/WorkingWithStrings/obj/Debug/net8.0/WorkingWithStrings.csproj.CoreCompileInputs.cache
+/Users/chwayita/RiderProjects/WorkingWithStrings/obj/Debug/net8.0/WorkingWithStrings.dll
+/Users/chwayita/RiderProjects/WorkingWithStrings/obj/Debug/net8.0/refint/WorkingWithStrings.dll
+/Users/chwayita/RiderProjects/WorkingWithStrings/obj/Debug/net8.0/WorkingWithStrings.pdb
+/Users/chwayita/RiderProjects/WorkingWithStrings/obj/Debug/net8.0/WorkingWithStrings.genruntimeconfig.cache
+/Users/chwayita/RiderProjects/WorkingWithStrings/obj/Debug/net8.0/ref/WorkingWithStrings.dll
